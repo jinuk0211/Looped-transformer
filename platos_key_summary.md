@@ -1,4 +1,5 @@
 # Plato's Key: 회전 하나로 LLM끼리 representation을 바꿔 끼우기
+모든 LLM은 언어를 통해 공유된 우리가 살아가는 세상을 표현하는 어떤 representation으로 수렴한다
 
 > **한 줄 요약**: 따로 학습된 두 LLM이 있을 때, **회전(rotation) 하나와 전역 스케일(global scale) 하나** 를 gradient descent 없이 **닫힌 형태(closed form)** 로 구한다. 이것만으로 한 LLM(**donor**)의 hidden state를 다른 LLM(**recipient**)이 **자기 것처럼 써서 사실을 회상(factual recall)** 할 수 있다. Stanford Hazy Research 블로그 글이다. **Platonic Representation Hypothesis (PRH)** 를 "두 representation이 비슷하다"는 수준이 아니라 **"실제로 바꿔 끼울 수 있다(interchangeable)"** 는 기능적 증거로 검증한다.
 
@@ -68,9 +69,9 @@
 
 ![Plato hands a glowing golden key along a beam of light to a small robot holding a cabinet of books](https://hazyresearch.stanford.edu/static/posts/2026-11-25-platos-key/hero.png)
 
-*원문 hero image. 플라톤이 빛줄기를 따라 빛나는 황금 열쇠를 책장을 든 작은 로봇에게 건넨다. 제목의 "key"는 두 가지를 겹쳐 가리키는 것으로 보인다(요약자 해석).*
+*원문 hero image. 플라톤이 빛줄기를 따라 빛나는 황금 열쇠를 책장을 든 작은 로봇에게 건넨다. 제목의 "key"는 두 가지를 겹쳐 가리키는 것으로 보인다.*
 
-- 사실 회상에서 질의 역할을 하는 **key** representation이다. 로봇이 든 책장은 weight에 저장된 기억(value)이다.
+- Factual recall에서 질의 역할을 하는 **key** representation이다. 로봇이 든 책장은 weight에 저장된 기억(value)이다.
 - **Plato** 는 PRH의 이름이 온 플라톤의 "동굴의 비유"다. 여러 model은 하나의 실재(이데아)를 서로 다른 각도에서 본 그림자라는 뜻이다.
 
 ---
