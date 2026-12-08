@@ -141,7 +141,7 @@
 
 #### Figure 1 (1/3) Extract
 
-![Figure 1 step 1 Extract: take the donor's hidden state at France](platos_key_figures/fig1_1_extract.png)
+<img width="1361" height="859" alt="image" src="https://github.com/user-attachments/assets/be93c6a6-9aaa-447e-9e0b-be4f5ac1f8a0" />
 
 *Extract. Donor의 "France" 위치 hidden state를 꺼낸다.*
 
@@ -154,7 +154,8 @@
 
 #### Figure 1 (2/3) Map
 
-![Figure 1 step 2 Map: rotate and scale the state into the recipient's representation space](platos_key_figures/fig1_2_map.png)
+<img width="1361" height="859" alt="image" src="https://github.com/user-attachments/assets/04ce104a-9e20-49bb-8a3b-a0b95d628595" />
+
 
 *Map. 그 state를 회전하고 스케일해 recipient의 representation 공간으로 옮긴다.*
 
@@ -164,7 +165,7 @@
 
 #### Figure 1 (3/3) Swap
 
-![Figure 1 step 3 Swap: replace the recipient's state at Germany; the recipient now answers Paris instead of Berlin](platos_key_figures/fig1_3_swap.png)
+<img width="1361" height="859" alt="image" src="https://github.com/user-attachments/assets/9a4d1cae-660d-48f1-beec-cf9e84f0907f" />
 
 *Swap. Recipient의 "Germany" 위치 state를 바꿔 넣는다. 이제 recipient는 "Berlin" 대신 "Paris"라고 답한다.*
 
@@ -300,7 +301,7 @@ s_{\mathrm{LS}} \le \frac{\lVert \tilde{Z}_B \rVert_F}{\lVert \tilde{Z}_A \rVert
 
 ### 5.1 Figure 2
 
-![Figure 2: (a) rotated keys achieve 41% transfer accuracy vs 55% for self-swap; (b) other maps rarely beat the rotation](platos_key_figures/fig2.png)
+<img width="1361" height="573" alt="image" src="https://github.com/user-attachments/assets/73f0458f-76ee-43a1-b16b-c11dea66fc84" />
 
 *원문 캡션: 20개 model pair의 transfer accuracy. (a) 점 하나가 model pair 하나이고, 선은 중앙값이다. Control에는 무작위 회전과 섞은(shuffled) 회전이 있다. (b) 각 맵이 우리 회전보다 **유의하게** 낫거나 나쁜 model pair 수다(Holm 보정 p < 0.05).*
 
@@ -412,7 +413,8 @@ Self-swap:
 
 #### Figure 3 (1/3) Chaining
 
-![Figure 3 step 1 Chaining: Gemma (A) to Llama (B) to Qwen (C) via R1 and R2; chained is approximately direct, median 99%](platos_key_figures/fig3_1_chaining.png)
+<img width="1361" height="810" alt="image" src="https://github.com/user-attachments/assets/87a57013-52c5-4e51-8d8e-e95cc0eb3eeb" />
+
 
 *Chaining. 회전을 이어 붙인 A → B → C는 직접 회전 A → C transfer accuracy의 중앙값 99%를 유지한다.*
 
@@ -423,7 +425,8 @@ Self-swap:
 
 #### Figure 3 (2/3) Compression
 
-![Figure 3 step 2 Compression: a rotation fit on the top 256 principal components keeps 74% of the transfer](platos_key_figures/fig3_2_compression.png)
+<img width="1361" height="810" alt="image" src="https://github.com/user-attachments/assets/84c5ee1a-9ddf-48fc-a6bd-aa7050a0faad" />
+
 
 *Compression. 상위 256개 principal component에서 맞춘 회전은 full rotation transfer accuracy의 중앙값 74%를 유지한다. Component 16개만 쓰면 중앙값이 4%로 떨어진다.*
 
@@ -432,7 +435,8 @@ Self-swap:
 
 #### Figure 3 (3/3) Shared space?
 
-![Figure 3 step 3 Shared space: both results are consistent with LLMs being rotated views of one shared, lower-dimensional space](platos_key_figures/fig3_3_shared_space.png)
+<img width="1361" height="810" alt="image" src="https://github.com/user-attachments/assets/335d3313-8fb9-49c6-bab8-804f1580cc9b" />
+
 
 *Shared space? 두 결과는 모두 LLM들이 **하나의 공유된 저차원 공간을 서로 다르게 회전해 본 것** 이라는 그림과 맞는다.*
 
@@ -458,7 +462,7 @@ Self-swap:
 
 ### 6.3 Figure 4
 
-![Figure 4: (a) chaining retains 99% of direct accuracy, 40 of 47 chains at least 95%; (b) 256 components keep 74% of the transfer](platos_key_figures/fig4.png)
+<img width="1361" height="592" alt="image" src="https://github.com/user-attachments/assets/771b52f2-8d51-4c28-a796-bf78983769c3" />
 
 *원문 캡션: 이어 붙인 회전과 압축한 회전의 transfer accuracy. (a) 점 하나가 chain 하나다. 회색 띠는 direct 정확도의 95% 이상 구간이다. (b) Full rotation 대비 정확도다(model pair 20개의 중앙값과 IQR).*
 
@@ -525,7 +529,7 @@ Self-swap:
 
 #### Figure 5 (1/3) Own key
 
-![Figure 5 step 1 Own key: with its own key for Interstellar, the recipient answers Denis Villeneuve](platos_key_figures/fig5_1_own_key.png)
+<img width="1361" height="776" alt="image" src="https://github.com/user-attachments/assets/cc57bc24-a16c-42be-857e-f12763b17437" />
 
 *Own key. "Interstellar"에 대한 자기 key로, recipient는 "Denis Villeneuve"라고 답한다.*
 
@@ -540,7 +544,8 @@ Self-swap:
 
 #### Figure 5 (2/3) Donor key
 
-![Figure 5 step 2 Donor key: swap in the donor's rotated and scaled key for Interstellar](platos_key_figures/fig5_2_donor_key.png)
+<img width="1361" height="776" alt="image" src="https://github.com/user-attachments/assets/aab49026-ec30-4fd5-8682-a535b45a7570" />
+
 
 *Donor key. Donor의 "Interstellar" key를 회전·스케일해 바꿔 넣는다.*
 
@@ -549,7 +554,7 @@ Self-swap:
 
 #### Figure 5 (3/3) Unlock
 
-![Figure 5 step 3 Unlock: the donor's key retrieves the stored answer Christopher Nolan from the recipient's memory](platos_key_figures/fig5_3_unlock.png)
+<img width="1361" height="776" alt="image" src="https://github.com/user-attachments/assets/c4a40e76-a3b3-4806-9526-c35776a0b6af" />
 
 *Unlock. Donor의 key가 recipient의 기억에서 저장된 답 "Christopher Nolan"을 꺼낸다.*
 
@@ -602,7 +607,7 @@ Self-swap:
 
 #### Figure 6 (1/3) Twelve views
 
-![Figure 6 step 1 Twelve views: each LLM has its own representation space](platos_key_figures/fig6_1_twelve_views.png)
+<img width="1090" height="834" alt="image" src="https://github.com/user-attachments/assets/1559c707-5663-4829-82a8-31803632cff9" />
 
 *Twelve views. 각 LLM은 자기만의 representation 공간을 가진다.*
 
@@ -612,7 +617,7 @@ Self-swap:
 
 #### Figure 6 (2/3) Align
 
-![Figure 6 step 2 Align: jointly fit a rotation and scale for each LLM](platos_key_figures/fig6_2_align.png)
+<img width="1090" height="834" alt="image" src="https://github.com/user-attachments/assets/289b65eb-5006-4190-8028-c1ff376fe0b4" />
 
 *Align. LLM마다 회전과 스케일을 하나씩 **함께(jointly)** 맞춘다.*
 
@@ -622,7 +627,7 @@ Self-swap:
 
 #### Figure 6 (3/3) Shared space?
 
-![Figure 6 step 3 Shared space: if LLMs share one underlying geometry, corresponding representations should align](platos_key_figures/fig6_3_shared_space.png)
+<img width="1090" height="834" alt="image" src="https://github.com/user-attachments/assets/734f1886-1879-40d6-8fdd-9f4978c8b9ef" />
 
 *Shared space? LLM들이 하나의 밑바탕 기하를 공유한다면, 서로 대응하는 representation들이 정렬되어야 한다.*
 
