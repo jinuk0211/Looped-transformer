@@ -47,7 +47,7 @@
 
 - **질문**: 한 LLM이 **gradient descent 없이** 다른 LLM의 representation을 자기 것 대신 쓸 수 있을까?
 - **방법**
-  - 사실 회상을 **key–value lookup** 으로 본다. 앞~중간 layer가 주어의 마지막 token 위치에 **key** 를 만들고, 뒤쪽 layer가 그 key로 weight에서 **value**(답)를 꺼낸다.
+  - Factual recall을 **key–value lookup** 으로 본다. 앞~중간 layer가 주어의 마지막 token 위치에 **key** 를 만들고, 뒤쪽 layer가 그 key로 weight에서 **value**(답)를 꺼낸다.
   - Donor의 key(예: "France" 위치의 hidden state)를 **회전 + 전역 스케일** 로 recipient의 좌표계로 옮긴다. 그리고 recipient의 key 자리(예: "Germany" 위치)에 **딱 하나만** 바꿔 끼운다(swap).
   - 맵은 **orthogonal Procrustes** 다. 두 model이 모두 아는 학습 사실 **5,000개 미만** 으로, SVD 한 번이면 닫힌 형태로 구해진다.
 - **결과 1, Transfer**
